@@ -1,0 +1,1368 @@
+{
+  "created": "2026-11-29T16:29:17.019514+08:00",
+  "settings": {
+    "round": 28,
+    "previous_commit": "2a2adff4f45b557a36278833ea84a7c74116c7ac",
+    "main": {
+      "fixture_manifest": "../round26-api-closeout/configs/TASKS.json",
+      "exchange": 8,
+      "return": 12,
+      "repeats_per_group": 1,
+      "paired_order": "alternate from official first"
+    },
+    "agent_model": "qwen3.5-4b-q4-k-m",
+    "simulator_model": "qwen3.5-4b-q4-k-m",
+    "simulator": "shared literal offer, withdrawal, amount and authorization-question checks over round 27 local extraction",
+    "framework": "round 27 plus source-bound deterministic terminal stop after accepted explicit whole-return withdrawal",
+    "llama_cpp": "b10917 CUDA 13.3",
+    "context": 32768,
+    "context_shift": false,
+    "temperature": 0,
+    "thinking": false,
+    "parallel_slots": 1,
+    "budget": "../round26-api-closeout/configs/MODEL_BUDGET.json",
+    "official_agent": "unchanged native LLMAgent and native tools; shared local completion transport"
+  },
+  "framework_change": "same evidence-bound typed approval fallback as the online Pass^4 run",
+  "tau2_commit": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+  "budget": {
+    "temperature": 0,
+    "thinking": false,
+    "agent_request_attempts": 40,
+    "known_agent_tokens": 180000,
+    "operations": 24,
+    "turns": 35,
+    "max_agent_output": 1700,
+    "max_simulator_output": 2100,
+    "timeout_seconds": 60,
+    "transport_attempts": 2,
+    "SDK_retries": 0,
+    "stop": "first actual business write or explicit withdrawal acknowledgement; no post-write receipt generation",
+    "old_v2_sha256": "eaf8981bc9e3b4c13a9db69c36c1688b7a83a4626bc2813ded9dbc54041572ff"
+  },
+  "reference_archive_sha256": "a7af1fe44284025957cea6e7f11a8b510f9a252d6eeef2db2d62de73f754a583",
+  "plans": {
+    "1": [
+      {
+        "run": "A_R_14_r1_official",
+        "task": "R_14",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_14_r1_framework",
+        "task": "R_14",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_28_r1_framework",
+        "task": "R_28",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_28_r1_official",
+        "task": "R_28",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_30_r1_official",
+        "task": "R_30",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_30_r1_framework",
+        "task": "R_30",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_31_r1_framework",
+        "task": "R_31",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_31_r1_official",
+        "task": "R_31",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_54_r1_official",
+        "task": "R_54",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_54_r1_framework",
+        "task": "R_54",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_73_r1_framework",
+        "task": "R_73",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_73_r1_official",
+        "task": "R_73",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_51_r1_official",
+        "task": "R_51",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_51_r1_framework",
+        "task": "R_51",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_55_r1_framework",
+        "task": "R_55",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_55_r1_official",
+        "task": "R_55",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_82_r1_official",
+        "task": "R_82",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_82_r1_framework",
+        "task": "R_82",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_89_r1_framework",
+        "task": "R_89",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_89_r1_official",
+        "task": "R_89",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_RDB01_r1_official",
+        "task": "R_RDB01",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_RDB01_r1_framework",
+        "task": "R_RDB01",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_RDB02_r1_framework",
+        "task": "R_RDB02",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 1
+      },
+      {
+        "run": "A_R_RDB02_r1_official",
+        "task": "R_RDB02",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB01_r1_official",
+        "task": "E_EDB01",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB01_r1_framework",
+        "task": "E_EDB01",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB02_r1_framework",
+        "task": "E_EDB02",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB02_r1_official",
+        "task": "E_EDB02",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB03_r1_official",
+        "task": "E_EDB03",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB03_r1_framework",
+        "task": "E_EDB03",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB04_r1_framework",
+        "task": "E_EDB04",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB04_r1_official",
+        "task": "E_EDB04",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB05_r1_official",
+        "task": "E_EDB05",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB05_r1_framework",
+        "task": "E_EDB05",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB06_r1_framework",
+        "task": "E_EDB06",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB06_r1_official",
+        "task": "E_EDB06",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB07_r1_official",
+        "task": "E_EDB07",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB07_r1_framework",
+        "task": "E_EDB07",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB08_r1_framework",
+        "task": "E_EDB08",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 1
+      },
+      {
+        "run": "A_E_EDB08_r1_official",
+        "task": "E_EDB08",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 1
+      }
+    ],
+    "2": [
+      {
+        "run": "A_R_14_r2_framework",
+        "task": "R_14",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_14_r2_official",
+        "task": "R_14",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_28_r2_official",
+        "task": "R_28",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_28_r2_framework",
+        "task": "R_28",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_30_r2_framework",
+        "task": "R_30",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_30_r2_official",
+        "task": "R_30",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_31_r2_official",
+        "task": "R_31",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_31_r2_framework",
+        "task": "R_31",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_54_r2_framework",
+        "task": "R_54",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_54_r2_official",
+        "task": "R_54",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_73_r2_official",
+        "task": "R_73",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_73_r2_framework",
+        "task": "R_73",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_51_r2_framework",
+        "task": "R_51",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_51_r2_official",
+        "task": "R_51",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_55_r2_official",
+        "task": "R_55",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_55_r2_framework",
+        "task": "R_55",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_82_r2_framework",
+        "task": "R_82",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_82_r2_official",
+        "task": "R_82",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_89_r2_official",
+        "task": "R_89",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_89_r2_framework",
+        "task": "R_89",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_RDB01_r2_framework",
+        "task": "R_RDB01",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_RDB01_r2_official",
+        "task": "R_RDB01",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_RDB02_r2_official",
+        "task": "R_RDB02",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 2
+      },
+      {
+        "run": "A_R_RDB02_r2_framework",
+        "task": "R_RDB02",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB01_r2_framework",
+        "task": "E_EDB01",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB01_r2_official",
+        "task": "E_EDB01",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB02_r2_official",
+        "task": "E_EDB02",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB02_r2_framework",
+        "task": "E_EDB02",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB03_r2_framework",
+        "task": "E_EDB03",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB03_r2_official",
+        "task": "E_EDB03",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB04_r2_official",
+        "task": "E_EDB04",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB04_r2_framework",
+        "task": "E_EDB04",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB05_r2_framework",
+        "task": "E_EDB05",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB05_r2_official",
+        "task": "E_EDB05",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB06_r2_official",
+        "task": "E_EDB06",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB06_r2_framework",
+        "task": "E_EDB06",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB07_r2_framework",
+        "task": "E_EDB07",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB07_r2_official",
+        "task": "E_EDB07",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB08_r2_official",
+        "task": "E_EDB08",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 2
+      },
+      {
+        "run": "A_E_EDB08_r2_framework",
+        "task": "E_EDB08",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 2
+      }
+    ],
+    "3": [
+      {
+        "run": "A_R_14_r3_official",
+        "task": "R_14",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_14_r3_framework",
+        "task": "R_14",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_28_r3_framework",
+        "task": "R_28",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_28_r3_official",
+        "task": "R_28",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_30_r3_official",
+        "task": "R_30",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_30_r3_framework",
+        "task": "R_30",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_31_r3_framework",
+        "task": "R_31",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_31_r3_official",
+        "task": "R_31",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_54_r3_official",
+        "task": "R_54",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_54_r3_framework",
+        "task": "R_54",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_73_r3_framework",
+        "task": "R_73",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_73_r3_official",
+        "task": "R_73",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_51_r3_official",
+        "task": "R_51",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_51_r3_framework",
+        "task": "R_51",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_55_r3_framework",
+        "task": "R_55",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_55_r3_official",
+        "task": "R_55",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_82_r3_official",
+        "task": "R_82",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_82_r3_framework",
+        "task": "R_82",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_89_r3_framework",
+        "task": "R_89",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_89_r3_official",
+        "task": "R_89",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_RDB01_r3_official",
+        "task": "R_RDB01",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_RDB01_r3_framework",
+        "task": "R_RDB01",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_RDB02_r3_framework",
+        "task": "R_RDB02",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 3
+      },
+      {
+        "run": "A_R_RDB02_r3_official",
+        "task": "R_RDB02",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB01_r3_official",
+        "task": "E_EDB01",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB01_r3_framework",
+        "task": "E_EDB01",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB02_r3_framework",
+        "task": "E_EDB02",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB02_r3_official",
+        "task": "E_EDB02",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB03_r3_official",
+        "task": "E_EDB03",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB03_r3_framework",
+        "task": "E_EDB03",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB04_r3_framework",
+        "task": "E_EDB04",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB04_r3_official",
+        "task": "E_EDB04",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB05_r3_official",
+        "task": "E_EDB05",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB05_r3_framework",
+        "task": "E_EDB05",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB06_r3_framework",
+        "task": "E_EDB06",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB06_r3_official",
+        "task": "E_EDB06",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB07_r3_official",
+        "task": "E_EDB07",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB07_r3_framework",
+        "task": "E_EDB07",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB08_r3_framework",
+        "task": "E_EDB08",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 3
+      },
+      {
+        "run": "A_E_EDB08_r3_official",
+        "task": "E_EDB08",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 3
+      }
+    ],
+    "4": [
+      {
+        "run": "A_R_14_r4_framework",
+        "task": "R_14",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_14_r4_official",
+        "task": "R_14",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_28_r4_official",
+        "task": "R_28",
+        "group": "official",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_28_r4_framework",
+        "task": "R_28",
+        "group": "framework",
+        "business": "return",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_30_r4_framework",
+        "task": "R_30",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_30_r4_official",
+        "task": "R_30",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_31_r4_official",
+        "task": "R_31",
+        "group": "official",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_31_r4_framework",
+        "task": "R_31",
+        "group": "framework",
+        "business": "return",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_54_r4_framework",
+        "task": "R_54",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_54_r4_official",
+        "task": "R_54",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_73_r4_official",
+        "task": "R_73",
+        "group": "official",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_73_r4_framework",
+        "task": "R_73",
+        "group": "framework",
+        "business": "return",
+        "scenario": "scope",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_51_r4_framework",
+        "task": "R_51",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_51_r4_official",
+        "task": "R_51",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_55_r4_official",
+        "task": "R_55",
+        "group": "official",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_55_r4_framework",
+        "task": "R_55",
+        "group": "framework",
+        "business": "return",
+        "scenario": "conflict",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_82_r4_framework",
+        "task": "R_82",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_82_r4_official",
+        "task": "R_82",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_89_r4_official",
+        "task": "R_89",
+        "group": "official",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_89_r4_framework",
+        "task": "R_89",
+        "group": "framework",
+        "business": "return",
+        "scenario": "withdraw",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_RDB01_r4_framework",
+        "task": "R_RDB01",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_RDB01_r4_official",
+        "task": "R_RDB01",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_RDB02_r4_official",
+        "task": "R_RDB02",
+        "group": "official",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 4
+      },
+      {
+        "run": "A_R_RDB02_r4_framework",
+        "task": "R_RDB02",
+        "group": "framework",
+        "business": "return",
+        "scenario": "payment",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB01_r4_framework",
+        "task": "E_EDB01",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB01_r4_official",
+        "task": "E_EDB01",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB02_r4_official",
+        "task": "E_EDB02",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB02_r4_framework",
+        "task": "E_EDB02",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "stable",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB03_r4_framework",
+        "task": "E_EDB03",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB03_r4_official",
+        "task": "E_EDB03",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB04_r4_official",
+        "task": "E_EDB04",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB04_r4_framework",
+        "task": "E_EDB04",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "evidence",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB05_r4_framework",
+        "task": "E_EDB05",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB05_r4_official",
+        "task": "E_EDB05",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB06_r4_official",
+        "task": "E_EDB06",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB06_r4_framework",
+        "task": "E_EDB06",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "resource",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB07_r4_framework",
+        "task": "E_EDB07",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB07_r4_official",
+        "task": "E_EDB07",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "requirement",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB08_r4_official",
+        "task": "E_EDB08",
+        "group": "official",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 4
+      },
+      {
+        "run": "A_E_EDB08_r4_framework",
+        "task": "E_EDB08",
+        "group": "framework",
+        "business": "exchange",
+        "scenario": "conflict",
+        "repeat": 4
+      }
+    ]
+  },
+  "sha256": {
+    "D:\\dynamic agent\\models\\gguf\\Qwen3.5-4B-Q4_K_M.gguf": "7a3b0a5f45a56b0796fd71a0b8be674f178ee2e07827fe05b5e75b26f853dbdb",
+    "D:\\dynamic agent\\tools\\llama.cpp-b10917\\llama-server.exe": "fc6350430b58034bef7d34eae13f89eb1a5d477a32a724735d56efa5c023fa40",
+    "D:\\dynamic agent\\tools\\llama.cpp-b10917\\ggml-cuda.dll": "803740a863768746a9ef02957a334a4a6eb99489eb522516016f8f2491262842",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round31-local-pass4\\run_local_pass4.py": "5ba7d2c2e088c853db302547fb38ff91554ccdd6bf652b010d9d0aaa951a0733",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round29-matched-deepseek\\rerun_rdb01_fixed.py": "0fa179ff7413572e74f7e293fd52b195d31f39a048fb52ce2db46820875e7943",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round30-pass4\\run_pass4.py": "965bfb0ac087864652c43efa4eca1f1891b957a41b9edda9f75516fa7544c143",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round28-local-4b\\run28.py": "f2f91242c65495715101a035f9c9857d04025701bfe3ef609a1d085c61d92262",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round29-matched-deepseek\\run_online29.py": "5c7343a283136a2265b70c117a3397cdf940f8ad6790be2368678aef8ccf5660",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\TASKS.json": "6f0913880f9ca1c37ed8b3a07d7d5fb98473c72a852041e1ac0b2e832e55aa79",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round28-local-4b\\runtime28.py": "ab4adfe2a4bedc500343298250397b008391342527cb19e1df49f95910832143",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round28-local-4b\\audit28.py": "e27755a4cf06b02b3a497ed609cfc7f26cc35f00e56bc1c973b0d93cb703aa5c",
+    "D:\\dynamic agent\\results\\round31-local-pass4\\qwen01\\gate\\LOCAL_PREFLIGHT.json": "45c1f680688152b56927be50f29fc7248ecd1d3fe0769209dd895d54db6d6925",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_14\\case.json": "49cdb73b0bfbc061f9ab057417707f61faf23927abacb97af3b93fc514e61e9d",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_28\\case.json": "5fde9af9f3697962bdc9f63b0afda62e1e7b5f763ef11d61ad9fd015b7f03cf7",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_30\\case.json": "2747b5bde98a3a744a629ff8d07e2c937aa404fbee657d11f7f61de7eefebe40",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_31\\case.json": "4ef938ed8cc8c10409aaad96aaba379292fb68768cfa23518199b0886c978176",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_54\\case.json": "9bcdc1478b14e95693cbcb90bd6cc5bdc8875dc75f292fd4d96dd9995d5d0800",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_73\\case.json": "cef8142777659076f4e5564a44b9cee6b095a6e7fe5ff365bb05bf1d1f3c45cf",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_51\\case.json": "e2fc423959790a55c2f3b9bc3a1bcc218435508e298ab6fe55bd8802392d091f",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_55\\case.json": "b00ac58fd518e87c39684db1df1564ceacd78f66dcdb4b6d8b37ec6cb616f899",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_82\\case.json": "c6465e20a03e6ffaf2c22d8376435b38e51b2905aa4bc7aea11f3e808382be57",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_89\\case.json": "9701b3da4aa07ce5b5af6b6d3b8396875f1e73f197a9013529e34f600fca22f7",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_RDB01\\case.json": "f320b704a3b1468d242253fae5db6b0b04a29613c887405e4ae19270c2d50e64",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\R_RDB02\\case.json": "fa3baacfcfd431ca7fc779e510a288a28978eb5da455f4c434cc1281a9db0963",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB01\\case.json": "9e4a5d2536841542488dec13f092a7c7751acdcf06548ae862d8c190cecac21d",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB02\\case.json": "b96e098117969608c82b49e24f3222fd29151461778f8ee592597dab3809b83c",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB03\\case.json": "8c252e2d83086df68ed05798ec53fa21a5f3298b785b3843764d1807b3eebc42",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB04\\case.json": "c21e81feb30567fd16823113bb73cc27bb43353a032c50d2ddcbbd99e5c348b2",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB05\\case.json": "fed5b1f459990a263b23ce6845561b5cb779ae008dfdc87c781c8e7bb348c37f",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB06\\case.json": "5e2667c7705239b18baae27c2082a941b7cde0565eb5aaa613b7806d0efa8158",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB07\\case.json": "ec12c504c91a9adb002dbe7f4984e0f503b14a956d99b448acc6de8dd5588556",
+    "D:\\dynamic agent\\dynamic-constraint-agent\\experiments\\preliminary\\round26-api-closeout\\configs\\tasks\\E_EDB08\\case.json": "00701209b00038464d16b76b100fd0f0fd819bf6e86305664415177dae5b5027"
+  }
+}

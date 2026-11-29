@@ -38,5 +38,5 @@
 |28 本地 4B 复验|20 道题，两组各跑一次，汇总合规办结与轨迹样本。|[结果](round28-local-4b/RESULTS.md)|仓库内 A01/B01 原始轨迹|
 |29 DeepSeek 在线与定向修复|在线双组对照，复核 R_RDB01 并归档当前授权修复。|[目录](round29-matched-deepseek/README.md)|原批次与两次定向复跑归档|
 |30 DeepSeek Pass⁴|同一修复版本覆盖 20 道题，四轮共 160 条轨迹。官方 18/20、框架 20/20 四次均合规。|[目录](round30-pass4/README.md)|四轮原始轨迹与预检归档|
-|31 Qwen3.5-4B 本地 Pass⁴|复用第 28 轮本地环境，提供重复运行入口及离线预检。|[目录](round31-local-pass4/README.md)|本地运行后生成|
+|31 Qwen3.5-4B 本地 Pass⁴|20 题四轮共 160 条。官方 Pass¹ 68/80、Pass⁴ 17/20，框架 80/80、20/20。两组 9 道变化题四次均合规。|[结果](round31-local-pass4/results/qwen01/RESULTS.md)|[四轮原始轨迹与预检](round31-local-pass4/README.md#正式结果)|
 研究问题与三个模块依据见[研究定位](../../docs/research_basis.md)，逐轮决定见[研究日志](../../docs/research_log.md)。

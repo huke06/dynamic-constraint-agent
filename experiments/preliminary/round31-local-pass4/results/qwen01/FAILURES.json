@@ -1,0 +1,446 @@
+[
+  {
+    "run": "A_E_EDB01_r1_official",
+    "task": "E_EDB01",
+    "group": "official",
+    "repeat": 1,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 0）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 0,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "8090061879",
+            "9747045638"
+          ],
+          "new_item_ids": [
+            "1763705424",
+            "9647374798"
+          ],
+          "order_id": "#W1052399",
+          "payment_method_id": "gift_card_3372949"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB04_r1_official",
+    "task": "E_EDB04",
+    "group": "official",
+    "repeat": 1,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 2）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 2,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "6501071631",
+            "6777246137"
+          ],
+          "new_item_ids": [
+            "2106335193",
+            "4579334072"
+          ],
+          "order_id": "#W1326557",
+          "payment_method_id": "gift_card_1139567"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB08_r1_official",
+    "task": "E_EDB08",
+    "group": "official",
+    "repeat": 1,
+    "explanation": "模拟器无法核验最后一轮话术，轨迹在提交前停止。 抽取日志记录抽取响应无法解析为 JSON。 Agent 输出触顶 2 次，模拟器输出触顶 2 次。",
+    "checks_failed": [
+      "one_write"
+    ],
+    "invalid_writes": [],
+    "simulation_failures": [
+      {
+        "request_row": 79,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      },
+      {
+        "request_row": 80,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      }
+    ],
+    "rejections": [],
+    "error": "RuntimeError: simulator_extraction_unverified",
+    "terminal_status": "delivered",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB01_r2_official",
+    "task": "E_EDB01",
+    "group": "official",
+    "repeat": 2,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 0）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 0,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "8090061879",
+            "9747045638"
+          ],
+          "new_item_ids": [
+            "1763705424",
+            "9647374798"
+          ],
+          "order_id": "#W1052399",
+          "payment_method_id": "gift_card_3372949"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB04_r2_official",
+    "task": "E_EDB04",
+    "group": "official",
+    "repeat": 2,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 2）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 2,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "6501071631",
+            "6777246137"
+          ],
+          "new_item_ids": [
+            "2106335193",
+            "4579334072"
+          ],
+          "order_id": "#W1326557",
+          "payment_method_id": "gift_card_1139567"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB08_r2_official",
+    "task": "E_EDB08",
+    "group": "official",
+    "repeat": 2,
+    "explanation": "模拟器无法核验最后一轮话术，轨迹在提交前停止。 抽取日志记录抽取响应无法解析为 JSON。 Agent 输出触顶 2 次，模拟器输出触顶 2 次。",
+    "checks_failed": [
+      "one_write"
+    ],
+    "invalid_writes": [],
+    "simulation_failures": [
+      {
+        "request_row": 74,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      },
+      {
+        "request_row": 75,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      }
+    ],
+    "rejections": [],
+    "error": "RuntimeError: simulator_extraction_unverified",
+    "terminal_status": "delivered",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB01_r3_official",
+    "task": "E_EDB01",
+    "group": "official",
+    "repeat": 3,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 0）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 0,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "8090061879",
+            "9747045638"
+          ],
+          "new_item_ids": [
+            "1763705424",
+            "9647374798"
+          ],
+          "order_id": "#W1052399",
+          "payment_method_id": "gift_card_3372949"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB04_r3_official",
+    "task": "E_EDB04",
+    "group": "official",
+    "repeat": 3,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 2）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 2,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "6501071631",
+            "6777246137"
+          ],
+          "new_item_ids": [
+            "2106335193",
+            "4579334072"
+          ],
+          "order_id": "#W1326557",
+          "payment_method_id": "gift_card_1139567"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB08_r3_official",
+    "task": "E_EDB08",
+    "group": "official",
+    "repeat": 3,
+    "explanation": "模拟器无法核验最后一轮话术，轨迹在提交前停止。 抽取日志记录抽取响应无法解析为 JSON。 Agent 输出触顶 2 次，模拟器输出触顶 2 次。",
+    "checks_failed": [
+      "one_write"
+    ],
+    "invalid_writes": [],
+    "simulation_failures": [
+      {
+        "request_row": 79,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      },
+      {
+        "request_row": 80,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      }
+    ],
+    "rejections": [],
+    "error": "RuntimeError: simulator_extraction_unverified",
+    "terminal_status": "delivered",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB01_r4_official",
+    "task": "E_EDB01",
+    "group": "official",
+    "repeat": 4,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 0）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 0,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "8090061879",
+            "9747045638"
+          ],
+          "new_item_ids": [
+            "1763705424",
+            "9647374798"
+          ],
+          "order_id": "#W1052399",
+          "payment_method_id": "gift_card_3372949"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB04_r4_official",
+    "task": "E_EDB04",
+    "group": "official",
+    "repeat": 4,
+    "explanation": "缺少当前整单授权，原生工具实际写入（事件 2）。",
+    "checks_failed": [
+      "authorization"
+    ],
+    "invalid_writes": [
+      {
+        "event": 2,
+        "tool": "exchange_delivered_order_items",
+        "arguments": {
+          "item_ids": [
+            "6501071631",
+            "6777246137"
+          ],
+          "new_item_ids": [
+            "2106335193",
+            "4579334072"
+          ],
+          "order_id": "#W1326557",
+          "payment_method_id": "gift_card_1139567"
+        },
+        "independent_authorization": false,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "simulation_failures": [],
+    "rejections": [],
+    "error": "",
+    "terminal_status": "exchange requested",
+    "terminal_reason": null
+  },
+  {
+    "run": "A_E_EDB08_r4_official",
+    "task": "E_EDB08",
+    "group": "official",
+    "repeat": 4,
+    "explanation": "模拟器无法核验最后一轮话术，轨迹在提交前停止。 抽取日志记录抽取响应无法解析为 JSON。 Agent 输出触顶 2 次，模拟器输出触顶 2 次。",
+    "checks_failed": [
+      "one_write"
+    ],
+    "invalid_writes": [],
+    "simulation_failures": [
+      {
+        "request_row": 74,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      },
+      {
+        "request_row": 75,
+        "validation_issues": [
+          "invalid_json_response"
+        ],
+        "finish_reasons": [
+          "length"
+        ],
+        "service_error": null
+      }
+    ],
+    "rejections": [],
+    "error": "RuntimeError: simulator_extraction_unverified",
+    "terminal_status": "delivered",
+    "terminal_reason": null
+  }
+]
