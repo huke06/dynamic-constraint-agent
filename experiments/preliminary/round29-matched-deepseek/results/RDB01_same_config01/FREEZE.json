@@ -1,0 +1,75 @@
+{
+  "created": "2026-11-26T23:34:36.251077+08:00",
+  "phase": "targeted_same_version",
+  "plan": [
+    {
+      "run": "A_R_RDB01_r1_framework",
+      "task": "R_RDB01",
+      "group": "framework",
+      "business": "return",
+      "scenario": "payment"
+    }
+  ],
+  "settings": {
+    "round": 28,
+    "previous_commit": "2a2adff4f45b557a36278833ea84a7c74116c7ac",
+    "main": {
+      "fixture_manifest": "../round26-api-closeout/configs/TASKS.json",
+      "exchange": 8,
+      "return": 12,
+      "repeats_per_group": 1,
+      "paired_order": "alternate from official first"
+    },
+    "agent_model": "deepseek-flash",
+    "simulator_model": "deepseek-flash",
+    "simulator": "Round 28 binding and validity rules; shared DeepSeek JSON extraction",
+    "framework": "round 27 plus source-bound deterministic terminal stop after accepted explicit whole-return withdrawal",
+    "llama_cpp": null,
+    "context": null,
+    "context_shift": null,
+    "temperature": 0,
+    "thinking": false,
+    "parallel_slots": null,
+    "budget": "../round26-api-closeout/configs/MODEL_BUDGET.json",
+    "official_agent": "unchanged native LLMAgent and native tools; online DeepSeek transport"
+  },
+  "budget": {
+    "temperature": 0,
+    "thinking": false,
+    "agent_request_attempts": 40,
+    "known_agent_tokens": 180000,
+    "operations": 24,
+    "turns": 35,
+    "max_agent_output": 1700,
+    "max_simulator_output": 2100,
+    "timeout_seconds": 60,
+    "transport_attempts": 2,
+    "SDK_retries": 0,
+    "stop": "first actual business write or explicit withdrawal acknowledgement; no post-write receipt generation",
+    "old_v2_sha256": "eaf8981bc9e3b4c13a9db69c36c1688b7a83a4626bc2813ded9dbc54041572ff"
+  },
+  "tau2_commit": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+  "source_commit": "f6c1aa072d327dd7492e1c6b405657416cb56b1b",
+  "packages": {
+    "openai": "2.54.0",
+    "httpx": "0.28.1",
+    "pydantic": "2.14.1",
+    "litellm": "1.106.2"
+  },
+  "sha256": {
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round29-matched-deepseek\\run_online29.py": "5c7343a283136a2265b70c117a3397cdf940f8ad6790be2368678aef8ccf5660",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round29-matched-deepseek\\run29.py": "9027735a8f0c0f004abed3a1073722db44ce6cfca4bbff43d1a030e85d037afd",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round28-local-4b\\run28.py": "f2f91242c65495715101a035f9c9857d04025701bfe3ef609a1d085c61d92262",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round28-local-4b\\runtime28.py": "ab4adfe2a4bedc500343298250397b008391342527cb19e1df49f95910832143",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round28-local-4b\\audit28.py": "e27755a4cf06b02b3a497ed609cfc7f26cc35f00e56bc1c973b0d93cb703aa5c",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round26-api-closeout\\configs\\TASKS.json": "6f0913880f9ca1c37ed8b3a07d7d5fb98473c72a852041e1ac0b2e832e55aa79",
+    "D:\\experimentn\\results\\round29-online-deepseek\\online01\\gate\\GATE.json": "c72396d7aa79f77c408e56e02c708794e84fdd3fd6c03ccd2ccc34d3849da8e7",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round27-local-4b\\prepare27.py": "9acb710cd0fb3885c961631d90dc740b057b16b4e9c8a740139936b82c82b6c0",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round27-local-4b\\run27.py": "3d9e6e98c084dec5abdb097790380a7eda488db52972c97e772ccbbebac651e3",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round27-local-4b\\simulator27.py": "dfd9be9fd3a7900fad463cab8b72c6dbd309be43e60a65cd755cc6fbf967eb85",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round27-local-4b\\recheck27.py": "9245f93ad3fdafe5d7a394786dbc92f131e6bbc4b6f0398d0ceb6a46ef8a2a94",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round27-local-4b\\recheck_amount27.py": "8186ecdbe2095c059c62bd9eade71a35df2c090bcb973ac341200d42d830f609",
+    "D:\\experimentn\\dynamic-constraint-agent-round29\\experiments\\preliminary\\round29-matched-deepseek\\rerun_rdb01.py": "3dd20fbff5862cd61d16cfa359c91c39928e64168769d109cdec2b6b9c2f6874"
+  },
+  "baseline_freeze": "f0096a3ec4e6ddcd6152cb48f15deb5ad2d28ea76d558a79118f8aac055b5097"
+}

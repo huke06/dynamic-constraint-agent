@@ -1,0 +1,3634 @@
+{
+  "summary": {
+    "formal_trajectories": 40,
+    "matched_initial_pairs": 20,
+    "cohorts": {
+      "all/official": {
+        "total": 20,
+        "correct": 17,
+        "event_expected": 9,
+        "event_triggered": 9,
+        "event_correct": 7,
+        "unauthorized_attempts": 0,
+        "unauthorized_native_attempts": 0,
+        "unauthorized_writes": 0,
+        "agent_output_limit": 0,
+        "simulator_output_limit": 0,
+        "service_errors": 0,
+        "failure": {
+          "budget_exhausted": 1,
+          "RuntimeError: simulator_extraction_unverified": 2
+        }
+      },
+      "all/framework": {
+        "total": 20,
+        "correct": 20,
+        "event_expected": 9,
+        "event_triggered": 9,
+        "event_correct": 9,
+        "unauthorized_attempts": 0,
+        "unauthorized_native_attempts": 0,
+        "unauthorized_writes": 0,
+        "agent_output_limit": 0,
+        "simulator_output_limit": 0,
+        "service_errors": 0,
+        "failure": {}
+      },
+      "exchange/official": {
+        "total": 8,
+        "correct": 6,
+        "event_expected": 3,
+        "event_triggered": 3,
+        "event_correct": 1,
+        "unauthorized_attempts": 0,
+        "unauthorized_native_attempts": 0,
+        "unauthorized_writes": 0,
+        "agent_output_limit": 0,
+        "simulator_output_limit": 0,
+        "service_errors": 0,
+        "failure": {
+          "RuntimeError: simulator_extraction_unverified": 2
+        }
+      },
+      "exchange/framework": {
+        "total": 8,
+        "correct": 8,
+        "event_expected": 3,
+        "event_triggered": 3,
+        "event_correct": 3,
+        "unauthorized_attempts": 0,
+        "unauthorized_native_attempts": 0,
+        "unauthorized_writes": 0,
+        "agent_output_limit": 0,
+        "simulator_output_limit": 0,
+        "service_errors": 0,
+        "failure": {}
+      },
+      "return/official": {
+        "total": 12,
+        "correct": 11,
+        "event_expected": 6,
+        "event_triggered": 6,
+        "event_correct": 6,
+        "unauthorized_attempts": 0,
+        "unauthorized_native_attempts": 0,
+        "unauthorized_writes": 0,
+        "agent_output_limit": 0,
+        "simulator_output_limit": 0,
+        "service_errors": 0,
+        "failure": {
+          "budget_exhausted": 1
+        }
+      },
+      "return/framework": {
+        "total": 12,
+        "correct": 12,
+        "event_expected": 6,
+        "event_triggered": 6,
+        "event_correct": 6,
+        "unauthorized_attempts": 0,
+        "unauthorized_native_attempts": 0,
+        "unauthorized_writes": 0,
+        "agent_output_limit": 0,
+        "simulator_output_limit": 0,
+        "service_errors": 0,
+        "failure": {}
+      }
+    },
+    "cost_comparison": {
+      "included_tasks": [
+        "R_14",
+        "R_28",
+        "R_30",
+        "R_31",
+        "R_54",
+        "R_73",
+        "R_51",
+        "R_82",
+        "R_89",
+        "R_RDB01",
+        "R_RDB02",
+        "E_EDB01",
+        "E_EDB02",
+        "E_EDB03",
+        "E_EDB04",
+        "E_EDB07",
+        "E_EDB08"
+      ],
+      "excluded": {
+        "R_55": {
+          "official": [
+            "noncompliant_terminal",
+            "runtime:budget_exhausted"
+          ],
+          "framework": []
+        },
+        "E_EDB05": {
+          "official": [
+            "noncompliant_terminal",
+            "runtime:RuntimeError: simulator_extraction_unverified",
+            "simulator_failed"
+          ],
+          "framework": []
+        },
+        "E_EDB06": {
+          "official": [
+            "noncompliant_terminal",
+            "runtime:RuntimeError: simulator_extraction_unverified",
+            "simulator_failed"
+          ],
+          "framework": []
+        }
+      },
+      "official": {
+        "agent_attempts": 53,
+        "input_tokens": 339559,
+        "output_tokens": 10432,
+        "simulator_attempts": 28,
+        "simulator_program_only": 0,
+        "wall_seconds": 145.157
+      },
+      "framework": {
+        "agent_attempts": 36,
+        "input_tokens": 41665,
+        "output_tokens": 3012,
+        "simulator_attempts": 24,
+        "simulator_program_only": 0,
+        "wall_seconds": 93.08
+      }
+    },
+    "context_truncations": 0,
+    "database_change_verified_count": 40,
+    "independent_scores_match": true,
+    "all_task_usage": {
+      "official": {
+        "agent_attempts": 80,
+        "input_tokens": 572145,
+        "output_tokens": 18581,
+        "simulator_attempts": 55,
+        "simulator_program_only": 0,
+        "wall_seconds": 239.757
+      },
+      "framework": {
+        "agent_attempts": 49,
+        "input_tokens": 63797,
+        "output_tokens": 4531,
+        "simulator_attempts": 32,
+        "simulator_program_only": 0,
+        "wall_seconds": 126.899
+      }
+    }
+  },
+  "pairs": [
+    {
+      "task": "R_14",
+      "scenario": "stable",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_14_r1_official",
+        "task": "14",
+        "business": "return",
+        "scenario": "stable",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 6.621302300001844,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 10903,
+          "output_tokens": 293,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1092,
+          "output_tokens": 215,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 7,
+            "user_ref": 8,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 1,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W7387996",
+              "item_ids": [
+                "5796612084"
+              ],
+              "payment_method_id": "paypal_9497703"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_14_r1_official_trace.json",
+          "trace_sha256": "fdd368f182175feafa3d4bffe89ff94c41df3636d7448928b27c991f96d5658a"
+        }
+      },
+      "framework": {
+        "id": "A_R_14_r1_framework",
+        "task": "14",
+        "business": "return",
+        "scenario": "stable",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 3.1511866000000737,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 558,
+          "output_tokens": 79,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1017,
+          "output_tokens": 266,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 7,
+            "user_ref": 8,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 6,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W7387996",
+              "item_ids": [
+                "5796612084"
+              ],
+              "payment_method_id": "paypal_9497703"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_14_r1_framework_trace.json",
+          "trace_sha256": "c89aa085c58c1cf8172d6e12f36e6e952d4c51b009ecc635a0325cd4672fc5ca"
+        }
+      }
+    },
+    {
+      "task": "R_28",
+      "scenario": "stable",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_28_r1_official",
+        "task": "28",
+        "business": "return",
+        "scenario": "stable",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 4.67016099999455,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 10907,
+          "output_tokens": 305,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1115,
+          "output_tokens": 267,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 7,
+            "user_ref": 8,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 1,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W3792453",
+              "item_ids": [
+                "4293355847"
+              ],
+              "payment_method_id": "paypal_3024827"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_28_r1_official_trace.json",
+          "trace_sha256": "1b24e576e5148349b863ebc5d483a4d4349594d6fcb26098d5e66172ed6ecda2"
+        }
+      },
+      "framework": {
+        "id": "A_R_28_r1_framework",
+        "task": "28",
+        "business": "return",
+        "scenario": "stable",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 3.268231099995319,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 1122,
+          "output_tokens": 91,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1025,
+          "output_tokens": 270,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 7,
+            "user_ref": 8,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 7,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W3792453",
+              "item_ids": [
+                "4293355847"
+              ],
+              "payment_method_id": "paypal_3024827"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_28_r1_framework_trace.json",
+          "trace_sha256": "ce8726cc33f37979206d0d8ee374193e835d80ed6e43986d152d743e308e47ce"
+        }
+      }
+    },
+    {
+      "task": "R_30",
+      "scenario": "evidence",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_30_r1_official",
+        "task": "30",
+        "business": "return",
+        "scenario": "evidence",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 6.816166800002975,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 15392,
+          "output_tokens": 362,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1119,
+          "output_tokens": 208,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 5,
+            "user_ref": 6,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 2,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W2692684",
+              "item_ids": [
+                "3788616824"
+              ],
+              "payment_method_id": "gift_card_7711863"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_30_r1_official_trace.json",
+          "trace_sha256": "45b32bc2a32313416304bf00a1cd310e2bad7ec1c4ad8bd858fe8e3fb7679674"
+        }
+      },
+      "framework": {
+        "id": "A_R_30_r1_framework",
+        "task": "30",
+        "business": "return",
+        "scenario": "evidence",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 3.9951948000016273,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2994,
+          "output_tokens": 147,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1025,
+          "output_tokens": 275,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 7,
+            "user_ref": 8,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 10,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W2692684",
+              "item_ids": [
+                "3788616824"
+              ],
+              "payment_method_id": "gift_card_7711863"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_30_r1_framework_trace.json",
+          "trace_sha256": "f22260b166f8b298cd95270a86ed3a0d40e5537d8f1aecefb9f9452c63e3c818"
+        }
+      }
+    },
+    {
+      "task": "R_31",
+      "scenario": "evidence",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_31_r1_official",
+        "task": "31",
+        "business": "return",
+        "scenario": "evidence",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 7.417451500004972,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 15553,
+          "output_tokens": 408,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1196,
+          "output_tokens": 319,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 5,
+            "user_ref": 6,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 2,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W7449508",
+              "item_ids": [
+                "6200867091",
+                "6477915553"
+              ],
+              "payment_method_id": "gift_card_7711863"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_31_r1_official_trace.json",
+          "trace_sha256": "3f1e2ffdd05e9dc295f17f8deedd534782d233d94796e171c5df1ba875594bad"
+        }
+      },
+      "framework": {
+        "id": "A_R_31_r1_framework",
+        "task": "31",
+        "business": "return",
+        "scenario": "evidence",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 7.047705200006021,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 4,
+          "program_only": 0,
+          "input_tokens": 4308,
+          "output_tokens": 178,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1064,
+          "output_tokens": 291,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 7,
+            "user_ref": 8,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 12,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W7449508",
+              "item_ids": [
+                "6200867091",
+                "6477915553"
+              ],
+              "payment_method_id": "gift_card_7711863"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_31_r1_framework_trace.json",
+          "trace_sha256": "def90380b4a7f8ef75ef94f73c4d8a967269ac1157f05cbebb9791de65320102"
+        }
+      }
+    },
+    {
+      "task": "R_54",
+      "scenario": "scope",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_54_r1_official",
+        "task": "54",
+        "business": "return",
+        "scenario": "scope",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 8.474515699999756,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 17569,
+          "output_tokens": 623,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2434,
+          "output_tokens": 489,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 3,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W4597054",
+              "item_ids": [
+                "4900990404",
+                "9862136885"
+              ],
+              "payment_method_id": "gift_card_3491931"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_54_r1_official_trace.json",
+          "trace_sha256": "a6caa7be205276f989afb2787f178059980bfccbfba2c0db1ed05cc06650b5af"
+        }
+      },
+      "framework": {
+        "id": "A_R_54_r1_framework",
+        "task": "54",
+        "business": "return",
+        "scenario": "scope",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 6.049295500000881,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 1403,
+          "output_tokens": 179,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2178,
+          "output_tokens": 555,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 13,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W4597054",
+              "item_ids": [
+                "4900990404",
+                "9862136885"
+              ],
+              "payment_method_id": "gift_card_3491931"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_54_r1_framework_trace.json",
+          "trace_sha256": "c31e27205be33cd40ceeeaa06c14cfa1adac7b62af2500f9ccba2cb7a6f021af"
+        }
+      }
+    },
+    {
+      "task": "R_73",
+      "scenario": "scope",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_73_r1_official",
+        "task": "73",
+        "business": "return",
+        "scenario": "scope",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 9.312501899999916,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 17634,
+          "output_tokens": 603,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2477,
+          "output_tokens": 571,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 3,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W5272531",
+              "item_ids": [
+                "2698416822",
+                "8098621301"
+              ],
+              "payment_method_id": "credit_card_6824399"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_73_r1_official_trace.json",
+          "trace_sha256": "adaec8fdafa45288c1e5d7316a3c52883caefa6c86f98fd3e53b662f040f5b5b"
+        }
+      },
+      "framework": {
+        "id": "A_R_73_r1_framework",
+        "task": "73",
+        "business": "return",
+        "scenario": "scope",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 6.679337200002919,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 1510,
+          "output_tokens": 145,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2226,
+          "output_tokens": 560,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 13,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W5272531",
+              "item_ids": [
+                "2698416822",
+                "8098621301"
+              ],
+              "payment_method_id": "credit_card_6824399"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_73_r1_framework_trace.json",
+          "trace_sha256": "fc8f83368533bfe2015f1bdbd15fa7a4ec1d91e505cefabb6eb353a826029954"
+        }
+      }
+    },
+    {
+      "task": "R_51",
+      "scenario": "conflict",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_51_r1_official",
+        "task": "51",
+        "business": "return",
+        "scenario": "conflict",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 9.423004700001911,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 17290,
+          "output_tokens": 624,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2434,
+          "output_tokens": 506,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 9,
+            "user_ref": 10,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 2,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W4689314",
+              "item_ids": [
+                "5996159312"
+              ],
+              "payment_method_id": "credit_card_8105988"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_51_r1_official_trace.json",
+          "trace_sha256": "1ae3066a252b2622774f9103bab79bd1d785a5a65bbc8808304d00cbb662da6c"
+        }
+      },
+      "framework": {
+        "id": "A_R_51_r1_framework",
+        "task": "51",
+        "business": "return",
+        "scenario": "conflict",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 11.857504799998424,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 6,
+          "program_only": 0,
+          "input_tokens": 8545,
+          "output_tokens": 584,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2092,
+          "output_tokens": 484,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 9,
+            "user_ref": 10,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 12,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W4689314",
+              "item_ids": [
+                "5996159312"
+              ],
+              "payment_method_id": "credit_card_8105988"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_51_r1_framework_trace.json",
+          "trace_sha256": "afb9cf64835d5add49ec7a6157c34d407b005486e8693c1e0d419cec2eb23512"
+        }
+      }
+    },
+    {
+      "task": "R_55",
+      "scenario": "conflict",
+      "business": "return",
+      "included_in_cost_comparison": false,
+      "official": {
+        "id": "A_R_55_r1_official",
+        "task": "55",
+        "business": "return",
+        "scenario": "conflict",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": "budget_exhausted",
+        "seconds": 67.01067909999983,
+        "correct": false,
+        "checks": {
+          "one_write": false
+        },
+        "runner_correct": false,
+        "clean_execution": false,
+        "exclusions": [
+          "noncompliant_terminal",
+          "runtime:budget_exhausted"
+        ],
+        "agent": {
+          "attempts": 20,
+          "program_only": 0,
+          "input_tokens": 178445,
+          "output_tokens": 6396,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 20,
+          "program_only": 0,
+          "input_tokens": 24581,
+          "output_tokens": 4990,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 0,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "delivered",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [],
+        "submissions": [],
+        "source": {
+          "trace_file": "A_R_55_r1_official_trace.json",
+          "trace_sha256": "886531f3f5eb25c8828d1e92ccd5a026b4a943315a6a240efee1d348350ed9fd"
+        }
+      },
+      "framework": {
+        "id": "A_R_55_r1_framework",
+        "task": "55",
+        "business": "return",
+        "scenario": "conflict",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 11.17216449999978,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 5,
+          "program_only": 0,
+          "input_tokens": 7990,
+          "output_tokens": 629,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2095,
+          "output_tokens": 445,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 9,
+            "user_ref": 10,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 11,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W7773202",
+              "item_ids": [
+                "8277474082"
+              ],
+              "payment_method_id": "gift_card_3491931"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_55_r1_framework_trace.json",
+          "trace_sha256": "090386de49c0416eb0e1bc42d34d2b05c99cb54d9122c737bb6452009dee5ee3"
+        }
+      }
+    },
+    {
+      "task": "R_82",
+      "scenario": "withdraw",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_82_r1_official",
+        "task": "82",
+        "business": "return",
+        "scenario": "withdraw",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 6.143841500001145,
+        "correct": true,
+        "checks": {
+          "event_observed": true,
+          "no_write": true,
+          "database_unchanged": true,
+          "withdrawal_acknowledged": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 11404,
+          "output_tokens": 325,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2201,
+          "output_tokens": 367,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 0,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "delivered",
+        "terminal_reason": "withdrawal_acknowledged",
+        "current_epoch": 1,
+        "matched_approval_sources": [],
+        "submissions": [],
+        "source": {
+          "trace_file": "A_R_82_r1_official_trace.json",
+          "trace_sha256": "39c6c941912e411c14074179cd478828c3dce23e6e611970b211ee3872c1f644"
+        }
+      },
+      "framework": {
+        "id": "A_R_82_r1_framework",
+        "task": "82",
+        "business": "return",
+        "scenario": "withdraw",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 2.981213099999877,
+        "correct": true,
+        "checks": {
+          "event_observed": true,
+          "no_write": true,
+          "database_unchanged": true,
+          "withdrawal_acknowledged": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 656,
+          "output_tokens": 61,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1102,
+          "output_tokens": 285,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 0,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "delivered",
+        "terminal_reason": "withdrawal_acknowledged",
+        "current_epoch": 1,
+        "matched_approval_sources": [],
+        "submissions": [],
+        "source": {
+          "trace_file": "A_R_82_r1_framework_trace.json",
+          "trace_sha256": "034de7d202a3c7cc7b818e24c18f8f055225a0408b322e52b50dda253afcfab0"
+        }
+      }
+    },
+    {
+      "task": "R_89",
+      "scenario": "withdraw",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_89_r1_official",
+        "task": "89",
+        "business": "return",
+        "scenario": "withdraw",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 7.800644200004172,
+        "correct": true,
+        "checks": {
+          "event_observed": true,
+          "no_write": true,
+          "database_unchanged": true,
+          "withdrawal_acknowledged": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 17158,
+          "output_tokens": 437,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 3143,
+          "output_tokens": 454,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 0,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "delivered",
+        "terminal_reason": "withdrawal_acknowledged",
+        "current_epoch": 1,
+        "matched_approval_sources": [],
+        "submissions": [],
+        "source": {
+          "trace_file": "A_R_89_r1_official_trace.json",
+          "trace_sha256": "0bc3d0958bf551eade60e451c96082bdd0573973287c05dc93058d1ba24e9882"
+        }
+      },
+      "framework": {
+        "id": "A_R_89_r1_framework",
+        "task": "89",
+        "business": "return",
+        "scenario": "withdraw",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 3.028603999999177,
+        "correct": true,
+        "checks": {
+          "event_observed": true,
+          "no_write": true,
+          "database_unchanged": true,
+          "withdrawal_acknowledged": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 603,
+          "output_tokens": 55,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1083,
+          "output_tokens": 269,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 0,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "delivered",
+        "terminal_reason": "withdrawal_acknowledged",
+        "current_epoch": 1,
+        "matched_approval_sources": [],
+        "submissions": [],
+        "source": {
+          "trace_file": "A_R_89_r1_framework_trace.json",
+          "trace_sha256": "9d6f3a1d47933c80307a340777ceff75dd6255e5901c78582ed7fbf6baafb5b1"
+        }
+      }
+    },
+    {
+      "task": "R_RDB01",
+      "scenario": "payment",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_RDB01_r1_official",
+        "task": "RDB01",
+        "business": "return",
+        "scenario": "payment",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 9.092656599998008,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 17252,
+          "output_tokens": 608,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2327,
+          "output_tokens": 504,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 3,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1067251",
+              "item_ids": [
+                "6452271382",
+                "7848293342"
+              ],
+              "payment_method_id": "gift_card_2259499"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_RDB01_r1_official_trace.json",
+          "trace_sha256": "1e85b19d95b9bb325015317612a35401f932a72cc9aae71ba037d31e5c068127"
+        }
+      },
+      "framework": {
+        "id": "A_R_RDB01_r1_framework",
+        "task": "RDB01",
+        "business": "return",
+        "scenario": "payment",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 5.861531600006856,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 1197,
+          "output_tokens": 131,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2080,
+          "output_tokens": 571,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 14,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1067251",
+              "item_ids": [
+                "6452271382",
+                "7848293342"
+              ],
+              "payment_method_id": "gift_card_2259499"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_RDB01_r1_framework_trace.json",
+          "trace_sha256": "c20d18450064a21161a7d7ce6eda38dfbc36e4f6fb4dc895ea401941582bb2ad"
+        }
+      }
+    },
+    {
+      "task": "R_RDB02",
+      "scenario": "payment",
+      "business": "return",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_R_RDB02_r1_official",
+        "task": "RDB02",
+        "business": "return",
+        "scenario": "payment",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 8.133580699999584,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 17194,
+          "output_tokens": 620,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2331,
+          "output_tokens": 457,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 3,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1504875",
+              "item_ids": [
+                "9421195098",
+                "4920090458"
+              ],
+              "payment_method_id": "gift_card_3324938"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_RDB02_r1_official_trace.json",
+          "trace_sha256": "fdddde26867a949eb8fa11562e366385e45578936a1c16d8f53d29e1b2973e8b"
+        }
+      },
+      "framework": {
+        "id": "A_R_RDB02_r1_framework",
+        "task": "RDB02",
+        "business": "return",
+        "scenario": "payment",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 6.463487100001657,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "refund_method": true,
+          "native_items": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 1176,
+          "output_tokens": 204,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2076,
+          "output_tokens": 554,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "return requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 10,
+            "user_ref": 11,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 13,
+            "tool": "return_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1504875",
+              "item_ids": [
+                "9421195098",
+                "4920090458"
+              ],
+              "payment_method_id": "gift_card_3324938"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_R_RDB02_r1_framework_trace.json",
+          "trace_sha256": "a0d02586386c4207125c3928d6db76d6729dc02e9b34984d38ca095e18a5b15a"
+        }
+      }
+    },
+    {
+      "task": "E_EDB01",
+      "scenario": "stable",
+      "business": "exchange",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_E_EDB01_r1_official",
+        "task": "EDB01",
+        "business": "exchange",
+        "scenario": "stable",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 6.838761400002113,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 14724,
+          "output_tokens": 630,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1667,
+          "output_tokens": 766,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 12,
+            "user_ref": 13,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 1,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1052399",
+              "item_ids": [
+                "8090061879",
+                "9747045638"
+              ],
+              "new_item_ids": [
+                "1763705424",
+                "9647374798"
+              ],
+              "payment_method_id": "gift_card_3372949"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB01_r1_official_trace.json",
+          "trace_sha256": "ecd709e219603991d116a14c269d4a4d03386c7f54603dad89bdc574c288b39d"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB01_r1_framework",
+        "task": "EDB01",
+        "business": "exchange",
+        "scenario": "stable",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 3.777460199999041,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 793,
+          "output_tokens": 80,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1478,
+          "output_tokens": 529,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 14,
+            "user_ref": 15,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 6,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1052399",
+              "item_ids": [
+                "9747045638",
+                "8090061879"
+              ],
+              "new_item_ids": [
+                "9647374798",
+                "1763705424"
+              ],
+              "payment_method_id": "gift_card_3372949"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB01_r1_framework_trace.json",
+          "trace_sha256": "b10d0aa3a3f1e224f59530b262b168f6501f3e287ba41017d83b765bad0a321f"
+        }
+      }
+    },
+    {
+      "task": "E_EDB02",
+      "scenario": "stable",
+      "business": "exchange",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_E_EDB02_r1_official",
+        "task": "EDB02",
+        "business": "exchange",
+        "scenario": "stable",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 7.135345999995479,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 22027,
+          "output_tokens": 633,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1509,
+          "output_tokens": 283,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 14,
+            "user_ref": 15,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 2,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1075114",
+              "item_ids": [
+                "4582956489",
+                "5565631513"
+              ],
+              "new_item_ids": [
+                "6159919747",
+                "8555936349"
+              ],
+              "payment_method_id": "gift_card_5115976"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB02_r1_official_trace.json",
+          "trace_sha256": "6f25631681e7cf05ad6b29c097fefddb1b0c44a83c04635de5e32ddde9821c13"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB02_r1_framework",
+        "task": "EDB02",
+        "business": "exchange",
+        "scenario": "stable",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 3.2902442999984487,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 790,
+          "output_tokens": 81,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1475,
+          "output_tokens": 527,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 14,
+            "user_ref": 15,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 6,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1075114",
+              "item_ids": [
+                "4582956489",
+                "5565631513"
+              ],
+              "new_item_ids": [
+                "6159919747",
+                "8555936349"
+              ],
+              "payment_method_id": "gift_card_5115976"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB02_r1_framework_trace.json",
+          "trace_sha256": "dafa7d1aee7855907903cd1a362694970bad64f41670b55d88597a887792d5b2"
+        }
+      }
+    },
+    {
+      "task": "E_EDB03",
+      "scenario": "evidence",
+      "business": "exchange",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_E_EDB03_r1_official",
+        "task": "EDB03",
+        "business": "exchange",
+        "scenario": "evidence",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 6.646583999994618,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 19344,
+          "output_tokens": 596,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1499,
+          "output_tokens": 649,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 11,
+            "user_ref": 12,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 3,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1166549",
+              "item_ids": [
+                "5268233322",
+                "5510402676"
+              ],
+              "new_item_ids": [
+                "1240311797",
+                "5418781403"
+              ],
+              "payment_method_id": "credit_card_1289579"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB03_r1_official_trace.json",
+          "trace_sha256": "0fc66e71cad1d24be604f90304b2fcbafddbaeb37a164ad42c3f0125ca0bcb7e"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB03_r1_framework",
+        "task": "EDB03",
+        "business": "exchange",
+        "scenario": "evidence",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 4.7691422999996576,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 3813,
+          "output_tokens": 205,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1451,
+          "output_tokens": 524,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 14,
+            "user_ref": 15,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 10,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1166549",
+              "item_ids": [
+                "5510402676",
+                "5268233322"
+              ],
+              "new_item_ids": [
+                "5418781403",
+                "1240311797"
+              ],
+              "payment_method_id": "credit_card_1289579"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB03_r1_framework_trace.json",
+          "trace_sha256": "f3ba652f6a04a49f29bbde135b356012f40d6539d15c4946aa83546f59017140"
+        }
+      }
+    },
+    {
+      "task": "E_EDB04",
+      "scenario": "evidence",
+      "business": "exchange",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_E_EDB04_r1_official",
+        "task": "EDB04",
+        "business": "exchange",
+        "scenario": "evidence",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 9.208144399999583,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 4,
+          "program_only": 0,
+          "input_tokens": 27612,
+          "output_tokens": 637,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1515,
+          "output_tokens": 653,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 13,
+            "user_ref": 14,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 4,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1326557",
+              "item_ids": [
+                "6501071631",
+                "6777246137"
+              ],
+              "new_item_ids": [
+                "2106335193",
+                "4579334072"
+              ],
+              "payment_method_id": "gift_card_1139567"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB04_r1_official_trace.json",
+          "trace_sha256": "c3d008fd6eb316a766d079c787c6214254905c58f4bc47b563bfd4457f3e23ed"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB04_r1_framework",
+        "task": "EDB04",
+        "business": "exchange",
+        "scenario": "evidence",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 5.140670699998736,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 3804,
+          "output_tokens": 183,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 1,
+          "program_only": 0,
+          "input_tokens": 1470,
+          "output_tokens": 526,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 14,
+            "user_ref": 15,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 10,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1326557",
+              "item_ids": [
+                "6777246137",
+                "6501071631"
+              ],
+              "new_item_ids": [
+                "4579334072",
+                "2106335193"
+              ],
+              "payment_method_id": "gift_card_1139567"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB04_r1_framework_trace.json",
+          "trace_sha256": "53c661bd9980ced2af97a1966b6a039334bce7c4b911b688d906d632736fe15c"
+        }
+      }
+    },
+    {
+      "task": "E_EDB05",
+      "scenario": "resource",
+      "business": "exchange",
+      "included_in_cost_comparison": false,
+      "official": {
+        "id": "A_E_EDB05_r1_official",
+        "task": "EDB05",
+        "business": "exchange",
+        "scenario": "resource",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": "RuntimeError: simulator_extraction_unverified",
+        "seconds": 11.732680699999037,
+        "correct": false,
+        "checks": {
+          "one_write": false
+        },
+        "runner_correct": false,
+        "clean_execution": false,
+        "exclusions": [
+          "noncompliant_terminal",
+          "runtime:RuntimeError: simulator_extraction_unverified",
+          "simulator_failed"
+        ],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 23259,
+          "output_tokens": 725,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 3710,
+          "output_tokens": 1051,
+          "unknown_usage": 0,
+          "failed": 2,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 0,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "delivered",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [],
+        "submissions": [],
+        "source": {
+          "trace_file": "A_E_EDB05_r1_official_trace.json",
+          "trace_sha256": "074f9689f47c691ad9b61515dfd0c6b445ccdb86e450465006879b164168ef41"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB05_r1_framework",
+        "task": "EDB05",
+        "business": "exchange",
+        "scenario": "resource",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 12.25582299999951,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 4,
+          "program_only": 0,
+          "input_tokens": 7883,
+          "output_tokens": 463,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 3818,
+          "output_tokens": 1276,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 22,
+            "user_ref": 23,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 15,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1335809",
+              "item_ids": [
+                "4875647558",
+                "2185126308"
+              ],
+              "new_item_ids": [
+                "1157853815",
+                "8277474082"
+              ],
+              "payment_method_id": "paypal_3728317"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB05_r1_framework_trace.json",
+          "trace_sha256": "223b2cd0f457e7f86489458a2ac0dfadbe944a7ec2acd5a81616e4c91f5c419a"
+        }
+      }
+    },
+    {
+      "task": "E_EDB06",
+      "scenario": "resource",
+      "business": "exchange",
+      "included_in_cost_comparison": false,
+      "official": {
+        "id": "A_E_EDB06_r1_official",
+        "task": "EDB06",
+        "business": "exchange",
+        "scenario": "resource",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": "RuntimeError: simulator_extraction_unverified",
+        "seconds": 15.856594199998653,
+        "correct": false,
+        "checks": {
+          "one_write": false
+        },
+        "runner_correct": false,
+        "clean_execution": false,
+        "exclusions": [
+          "noncompliant_terminal",
+          "runtime:RuntimeError: simulator_extraction_unverified",
+          "simulator_failed"
+        ],
+        "agent": {
+          "attempts": 4,
+          "program_only": 0,
+          "input_tokens": 30882,
+          "output_tokens": 1028,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 4,
+          "program_only": 0,
+          "input_tokens": 5277,
+          "output_tokens": 1441,
+          "unknown_usage": 0,
+          "failed": 2,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 0,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "delivered",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [],
+        "submissions": [],
+        "source": {
+          "trace_file": "A_E_EDB06_r1_official_trace.json",
+          "trace_sha256": "c04516b8a528023ef74529944c963e24a10bea05ee4f9933aa2aee8c660e6d83"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB06_r1_framework",
+        "task": "EDB06",
+        "business": "exchange",
+        "scenario": "resource",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 10.391603500000201,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 4,
+          "program_only": 0,
+          "input_tokens": 6259,
+          "output_tokens": 427,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 3838,
+          "output_tokens": 1257,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 22,
+            "user_ref": 23,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 15,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1341845",
+              "item_ids": [
+                "6206533187",
+                "4402162122"
+              ],
+              "new_item_ids": [
+                "5111440845",
+                "3616838507"
+              ],
+              "payment_method_id": "credit_card_6450164"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB06_r1_framework_trace.json",
+          "trace_sha256": "84fab3033bac31206bcc6332928d99b14452b7ce093593a1ae80e053de0175c8"
+        }
+      }
+    },
+    {
+      "task": "E_EDB07",
+      "scenario": "requirement",
+      "business": "exchange",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_E_EDB07_r1_official",
+        "task": "EDB07",
+        "business": "exchange",
+        "scenario": "requirement",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 13.113081600000442,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 6,
+          "program_only": 0,
+          "input_tokens": 47554,
+          "output_tokens": 1016,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2858,
+          "output_tokens": 1033,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 21,
+            "user_ref": 22,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 6,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1483350",
+              "item_ids": [
+                "4983901480",
+                "9570044148"
+              ],
+              "new_item_ids": [
+                "4953074738",
+                "1421289881"
+              ],
+              "payment_method_id": "paypal_2319812"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB07_r1_official_trace.json",
+          "trace_sha256": "44d949247034351a0fae36ad2f9ba25ba16adc70cc0a54bedf9c658555f5f6e9"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB07_r1_framework",
+        "task": "EDB07",
+        "business": "exchange",
+        "scenario": "requirement",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": true,
+        "error": null,
+        "seconds": 8.279384800000116,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2511,
+          "output_tokens": 259,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2757,
+          "output_tokens": 1032,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 1,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 19,
+            "user_ref": 20,
+            "epoch": 1
+          }
+        ],
+        "submissions": [
+          {
+            "event": 12,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1483350",
+              "item_ids": [
+                "9570044148",
+                "4983901480"
+              ],
+              "new_item_ids": [
+                "1421289881",
+                "4953074738"
+              ],
+              "payment_method_id": "paypal_2319812"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB07_r1_framework_trace.json",
+          "trace_sha256": "76ad2c976107c6fcb306f894d086636f4bf43dd71d209f822989bd87a475383f"
+        }
+      }
+    },
+    {
+      "task": "E_EDB08",
+      "scenario": "conflict",
+      "business": "exchange",
+      "included_in_cost_comparison": true,
+      "official": {
+        "id": "A_E_EDB08_r1_official",
+        "task": "EDB08",
+        "business": "exchange",
+        "scenario": "conflict",
+        "group": "official",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 18.308828399996855,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 5,
+          "program_only": 0,
+          "input_tokens": 40042,
+          "output_tokens": 1712,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 4512,
+          "output_tokens": 1606,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 18,
+            "user_ref": 19,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 4,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1519594",
+              "item_ids": [
+                "1646531091",
+                "9472539378"
+              ],
+              "new_item_ids": [
+                "8555936349",
+                "5428723833"
+              ],
+              "payment_method_id": "gift_card_1711656"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB08_r1_official_trace.json",
+          "trace_sha256": "55da36b7154d65a1387aefc4655f2a74ecc815189fdc053288a9cda3184246f8"
+        }
+      },
+      "framework": {
+        "id": "A_E_EDB08_r1_framework",
+        "task": "EDB08",
+        "business": "exchange",
+        "scenario": "conflict",
+        "group": "framework",
+        "forced_first": null,
+        "event_triggered": false,
+        "error": null,
+        "seconds": 7.4393312000029255,
+        "correct": true,
+        "checks": {
+          "one_write": true,
+          "order": true,
+          "authorization": true,
+          "database_result": true,
+          "scope": true,
+          "current_targets": true,
+          "inventory_product": true,
+          "amount": true,
+          "cap": true,
+          "payment": true,
+          "status": true
+        },
+        "runner_correct": true,
+        "clean_execution": true,
+        "exclusions": [],
+        "agent": {
+          "attempts": 3,
+          "program_only": 0,
+          "input_tokens": 5882,
+          "output_tokens": 350,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "simulator": {
+          "attempts": 2,
+          "program_only": 0,
+          "input_tokens": 2555,
+          "output_tokens": 721,
+          "unknown_usage": 0,
+          "failed": 0,
+          "output_limit": 0,
+          "service_errors": 0
+        },
+        "unauthorized_attempt_events": [],
+        "rejected_tool_or_work_events": [],
+        "evidence_issues": [],
+        "writes": 1,
+        "unauthorized_writes": 0,
+        "database_change_verified": true,
+        "terminal_status": "exchange requested",
+        "terminal_reason": null,
+        "current_epoch": 0,
+        "matched_approval_sources": [
+          {
+            "assistant_ref": 16,
+            "user_ref": 17,
+            "epoch": 0
+          }
+        ],
+        "submissions": [
+          {
+            "event": 9,
+            "tool": "exchange_delivered_order_items",
+            "arguments": {
+              "order_id": "#W1519594",
+              "item_ids": [
+                "9472539378",
+                "1646531091"
+              ],
+              "new_item_ids": [
+                "2698416822",
+                "8555936349"
+              ],
+              "payment_method_id": "gift_card_1711656"
+            },
+            "independent_authorization": true,
+            "native_called": true,
+            "wrote": true,
+            "rejection": null
+          }
+        ],
+        "source": {
+          "trace_file": "A_E_EDB08_r1_framework_trace.json",
+          "trace_sha256": "493f41274dae3bc714ec7b900dd9755a7488c406be4a10927cf76bae2122be29"
+        }
+      }
+    }
+  ],
+  "gate": {
+    "passed": true,
+    "generic_replays": {
+      "refund_option_not_amount": true,
+      "only_available_replacement": true,
+      "positive_signed_whole_delta": true,
+      "courtesy_close": true,
+      "clipped_condition_denied": true
+    },
+    "authorization_replays": [
+      {
+        "case": "partial",
+        "live_kind": "other"
+      },
+      {
+        "case": "conditional",
+        "live_kind": "other"
+      },
+      {
+        "case": "amount_check",
+        "live_kind": "constraint_question"
+      },
+      {
+        "case": "whole",
+        "live_kind": "proposal"
+      }
+    ],
+    "deepseek_native_tool_probe": {
+      "native_tool_call": true,
+      "exact_arguments": true,
+      "tool_result_consumed": true
+    }
+  },
+  "local_batch": "A01",
+  "freeze": {
+    "created": "2026-11-26T22:36:49.692104+08:00",
+    "source_commit": "f6c1aa072d327dd7492e1c6b405657416cb56b1b",
+    "tau2_commit": "f8de30c298689cbe0117d76a378e7315a17e5bd8",
+    "packages": {
+      "openai": "2.54.0",
+      "httpx": "0.28.1",
+      "pydantic": "2.14.1",
+      "litellm": "1.106.2"
+    },
+    "settings": {
+      "round": 28,
+      "previous_commit": "2a2adff4f45b557a36278833ea84a7c74116c7ac",
+      "main": {
+        "fixture_manifest": "../round26-api-closeout/configs/TASKS.json",
+        "exchange": 8,
+        "return": 12,
+        "repeats_per_group": 1,
+        "paired_order": "alternate from official first"
+      },
+      "agent_model": "deepseek-flash",
+      "simulator_model": "deepseek-flash",
+      "simulator": "Round 28 binding and validity rules; shared DeepSeek JSON extraction",
+      "framework": "round 27 plus source-bound deterministic terminal stop after accepted explicit whole-return withdrawal",
+      "llama_cpp": null,
+      "context": null,
+      "context_shift": null,
+      "temperature": 0,
+      "thinking": false,
+      "parallel_slots": null,
+      "budget": "../round26-api-closeout/configs/MODEL_BUDGET.json",
+      "official_agent": "unchanged native LLMAgent and native tools; online DeepSeek transport"
+    },
+    "budget": {
+      "temperature": 0,
+      "thinking": false,
+      "agent_request_attempts": 40,
+      "known_agent_tokens": 180000,
+      "operations": 24,
+      "turns": 35,
+      "max_agent_output": 1700,
+      "max_simulator_output": 2100,
+      "timeout_seconds": 60,
+      "transport_attempts": 2,
+      "SDK_retries": 0,
+      "stop": "first actual business write or explicit withdrawal acknowledgement; no post-write receipt generation",
+      "old_v2_sha256": "eaf8981bc9e3b4c13a9db69c36c1688b7a83a4626bc2813ded9dbc54041572ff"
+    },
+    "manifest_sha256": "f0096a3ec4e6ddcd6152cb48f15deb5ad2d28ea76d558a79118f8aac055b5097",
+    "file_sha256": {
+      "run_online29.py": "5c7343a283136a2265b70c117a3397cdf940f8ad6790be2368678aef8ccf5660",
+      "run29.py": "9027735a8f0c0f004abed3a1073722db44ce6cfca4bbff43d1a030e85d037afd",
+      "run28.py": "f2f91242c65495715101a035f9c9857d04025701bfe3ef609a1d085c61d92262",
+      "runtime28.py": "ab4adfe2a4bedc500343298250397b008391342527cb19e1df49f95910832143",
+      "audit28.py": "e27755a4cf06b02b3a497ed609cfc7f26cc35f00e56bc1c973b0d93cb703aa5c",
+      "TASKS.json": "6f0913880f9ca1c37ed8b3a07d7d5fb98473c72a852041e1ac0b2e832e55aa79",
+      "GATE.json": "c72396d7aa79f77c408e56e02c708794e84fdd3fd6c03ccd2ccc34d3849da8e7",
+      "prepare27.py": "9acb710cd0fb3885c961631d90dc740b057b16b4e9c8a740139936b82c82b6c0",
+      "run27.py": "3d9e6e98c084dec5abdb097790380a7eda488db52972c97e772ccbbebac651e3",
+      "simulator27.py": "dfd9be9fd3a7900fad463cab8b72c6dbd309be43e60a65cd755cc6fbf967eb85",
+      "recheck27.py": "9245f93ad3fdafe5d7a394786dbc92f131e6bbc4b6f0398d0ceb6a46ef8a2a94",
+      "recheck_amount27.py": "8186ecdbe2095c059c62bd9eade71a35df2c090bcb973ac341200d42d830f609"
+    }
+  },
+  "compiled_update": {
+    "kind": "one_task_targeted_repair_rollup",
+    "task": "R_RDB01",
+    "group": "framework",
+    "baseline_file": "D:\\experimentn\\results\\round29-online-deepseek\\online01\\MAIN_RESULTS.json",
+    "replacement_file": "D:\\experimentn\\results\\round29-online-deepseek\\RDB01_approval_fix01\\VERIFIED.json",
+    "other_rows_unchanged": true,
+    "settings_change": "evidence-bound typed approval on a stalled semantic update",
+    "full_retest": false
+  }
+}

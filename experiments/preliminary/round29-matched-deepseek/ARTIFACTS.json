@@ -1,0 +1,20 @@
+[
+  {
+    "name": "online01.zip",
+    "sha256": "b7bd145d650fb12c1de9e05b32ab0982a4f7501f86ef836e0a3cfdacc595a64b",
+    "files": 215,
+    "bytes": 3902682
+  },
+  {
+    "name": "RDB01_same_config01.zip",
+    "sha256": "84cc999d5a698fa04c7072e93b61006378795051ef0562401acd1fe917f7261e",
+    "files": 13,
+    "bytes": 312097
+  },
+  {
+    "name": "RDB01_approval_fix01.zip",
+    "sha256": "3de3c99cf804c7d739865cda303999497a32a3023416c78f7fdd690b9664ee35",
+    "files": 14,
+    "bytes": 95846
+  }
+]

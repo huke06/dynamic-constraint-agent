@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "environment": "DeepSeek API",
+  "agent_model": "deepseek-flash",
+  "simulator_model": "deepseek-flash",
+  "groups": {
+    "official": {
+      "n": 20,
+      "correct": 17,
+      "all_agent_requests": 80,
+      "all_simulator_requests": 55,
+      "unknown_agent_usage": 0,
+      "service_errors": 0,
+      "mean_agent_requests": 4.0
+    },
+    "framework": {
+      "n": 20,
+      "correct": 19,
+      "all_agent_requests": 78,
+      "all_simulator_requests": 32,
+      "unknown_agent_usage": 0,
+      "service_errors": 0,
+      "mean_agent_requests": 3.9
+    }
+  },
+  "matched_clean_pairs": [
+    "R_14",
+    "R_28",
+    "R_30",
+    "R_31",
+    "R_54",
+    "R_73",
+    "R_51",
+    "R_82",
+    "R_89",
+    "R_RDB02",
+    "E_EDB01",
+    "E_EDB02",
+    "E_EDB03",
+    "E_EDB04",
+    "E_EDB07",
+    "E_EDB08"
+  ]
+}

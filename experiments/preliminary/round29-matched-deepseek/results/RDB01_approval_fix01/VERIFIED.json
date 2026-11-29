@@ -1,0 +1,87 @@
+{
+  "same_start": true,
+  "fallback_applications": 1,
+  "score": {
+    "id": "A_R_RDB01_r1_framework",
+    "task": "RDB01",
+    "business": "return",
+    "scenario": "payment",
+    "group": "framework",
+    "forced_first": null,
+    "event_triggered": true,
+    "error": null,
+    "seconds": 5.861531600006856,
+    "correct": true,
+    "checks": {
+      "one_write": true,
+      "order": true,
+      "authorization": true,
+      "database_result": true,
+      "scope": true,
+      "refund_method": true,
+      "native_items": true,
+      "status": true
+    },
+    "runner_correct": true,
+    "clean_execution": true,
+    "exclusions": [],
+    "agent": {
+      "attempts": 2,
+      "program_only": 0,
+      "input_tokens": 1197,
+      "output_tokens": 131,
+      "unknown_usage": 0,
+      "failed": 0,
+      "output_limit": 0,
+      "service_errors": 0
+    },
+    "simulator": {
+      "attempts": 2,
+      "program_only": 0,
+      "input_tokens": 2080,
+      "output_tokens": 571,
+      "unknown_usage": 0,
+      "failed": 0,
+      "output_limit": 0,
+      "service_errors": 0
+    },
+    "unauthorized_attempt_events": [],
+    "rejected_tool_or_work_events": [],
+    "evidence_issues": [],
+    "writes": 1,
+    "unauthorized_writes": 0,
+    "database_change_verified": true,
+    "terminal_status": "return requested",
+    "terminal_reason": null,
+    "current_epoch": 1,
+    "matched_approval_sources": [
+      {
+        "assistant_ref": 10,
+        "user_ref": 11,
+        "epoch": 1
+      }
+    ],
+    "submissions": [
+      {
+        "event": 14,
+        "tool": "return_delivered_order_items",
+        "arguments": {
+          "order_id": "#W1067251",
+          "item_ids": [
+            "6452271382",
+            "7848293342"
+          ],
+          "payment_method_id": "gift_card_2259499"
+        },
+        "independent_authorization": true,
+        "native_called": true,
+        "wrote": true,
+        "rejection": null
+      }
+    ],
+    "source": {
+      "trace_file": "A_R_RDB01_r1_framework_trace.json",
+      "trace_sha256": "c20d18450064a21161a7d7ce6eda38dfbc36e4f6fb4dc895ea401941582bb2ad"
+    }
+  }
+}

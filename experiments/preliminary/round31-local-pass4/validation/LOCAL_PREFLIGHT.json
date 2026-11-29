@@ -1,0 +1,15 @@
+{
+  "mode": "check_only",
+  "generic": {
+    "refund_option_not_amount": true,
+    "only_available_replacement": true,
+    "positive_signed_whole_delta": true,
+    "courtesy_close": true,
+    "clipped_condition_denied": true
+  },
+  "approval": {
+    "typed_approval": true,
+    "stale_epoch_rejected": true,
+    "conditional_approval_rejected": true
+  }
+}

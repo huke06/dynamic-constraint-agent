@@ -1,0 +1,32 @@
+[
+  {
+    "name": "deepseek01-r1.zip",
+    "sha256": "a73bdd8337b8bc98a5089fbc6dd5f54415e704874e1c102c4a13aa7ea3aedef7",
+    "files": 209,
+    "bytes": 3427764
+  },
+  {
+    "name": "deepseek01-r2.zip",
+    "sha256": "5fdc59a80d2e0638c10c5f08a44aa8441d911072374e443d84b653e17de7e5b6",
+    "files": 209,
+    "bytes": 3656660
+  },
+  {
+    "name": "deepseek01-r3.zip",
+    "sha256": "b624b919b35267ca908c3e95bf4cc400c09fb91f87d2b5b1a1974d7e12c8dcdb",
+    "files": 209,
+    "bytes": 3658224
+  },
+  {
+    "name": "deepseek01-r4.zip",
+    "sha256": "3fcd0070bb28c0712321aac43ce78c31b93377230578e42057a67647834ff078",
+    "files": 209,
+    "bytes": 3590209
+  },
+  {
+    "name": "deepseek01-gate.zip",
+    "sha256": "cc3a87c859cd16055ea86a5fe09d94a8d8af48cf3dd439e8aba3f022830c1592",
+    "files": 7,
+    "bytes": 8771
+  }
+]
