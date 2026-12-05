@@ -1,0 +1,10 @@
+{
+  "expected": 1112,
+  "completed": 1107,
+  "errors": 5,
+  "by_domain": {
+    "airline": 197,
+    "retail": 454,
+    "telecom": 456
+  }
+}

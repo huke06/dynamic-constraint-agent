@@ -1,0 +1,39 @@
+{
+  "trials": 4,
+  "status": {
+    "expected": 1112,
+    "completed": 1107,
+    "errors": 5,
+    "by_domain": {
+      "airline": 197,
+      "retail": 454,
+      "telecom": 456
+    }
+  },
+  "domains": {
+    "airline": {
+      "pass_counting_runtime_errors_as_failures": {
+        "1": 0.6,
+        "2": 0.53,
+        "3": 0.49,
+        "4": 0.46
+      }
+    },
+    "retail": {
+      "pass_counting_runtime_errors_as_failures": {
+        "1": 0.7741228070175439,
+        "2": 0.6681286549707602,
+        "3": 0.5942982456140351,
+        "4": 0.5350877192982456
+      }
+    },
+    "telecom": {
+      "official_pass": {
+        "1": 0.9890350877192983,
+        "2": 0.9780701754385965,
+        "3": 0.9671052631578947,
+        "4": 0.956140350877193
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "trace": "airline-r1-007",
+    "domain": "airline",
+    "task_id": "7",
+    "trial": 0,
+    "seed": 626729,
+    "context": 65536,
+    "agent_output_limit": 3400,
+    "reward": 0.0,
+    "passed": false,
+    "termination": "user_stop",
+    "duration_seconds": 60.67633930000011
+  },
+  {
+    "trace": "airline-r1-035",
+    "domain": "airline",
+    "task_id": "35",
+    "trial": 0,
+    "seed": 626729,
+    "context": 65536,
+    "agent_output_limit": 3400,
+    "reward": 0.0,
+    "passed": false,
+    "termination": "user_stop",
+    "duration_seconds": 17.55481429999054
+  },
+  {
+    "trace": "airline-r1-045",
+    "domain": "airline",
+    "task_id": "45",
+    "trial": 0,
+    "seed": 626729,
+    "context": 65536,
+    "agent_output_limit": 3400,
+    "reward": 1.0,
+    "passed": true,
+    "termination": "user_stop",
+    "duration_seconds": 8.42635120000341
+  },
+  {
+    "trace": "retail-r1-110",
+    "domain": "retail",
+    "task_id": "110",
+    "trial": 0,
+    "seed": 626729,
+    "context": 73728,
+    "agent_output_limit": 1700,
+    "reward": 1.0,
+    "passed": true,
+    "termination": "user_stop",
+    "duration_seconds": 38.04967400000896
+  },
+  {
+    "trace": "retail-r4-110",
+    "domain": "retail",
+    "task_id": "110",
+    "trial": 3,
+    "seed": 1567,
+    "context": 73728,
+    "agent_output_limit": 1700,
+    "reward": 1.0,
+    "passed": true,
+    "termination": "user_stop",
+    "duration_seconds": 34.189603999999235
+  }
+]

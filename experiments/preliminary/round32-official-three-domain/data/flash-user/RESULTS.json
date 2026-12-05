@@ -1,0 +1,32 @@
+{
+  "complete": false,
+  "status": {
+    "expected": 1112,
+    "completed": 1107,
+    "errors": 5,
+    "by_domain": {
+      "airline": 197,
+      "retail": 454,
+      "telecom": 456
+    }
+  },
+  "domains": {
+    "telecom": {
+      "tasks": 114,
+      "trajectories": 456,
+      "successes": 451,
+      "average_reward": 0.9890350877192983,
+      "pass": {
+        "1": 0.9890350877192983,
+        "2": 0.9780701754385965,
+        "3": 0.9671052631578947,
+        "4": 0.956140350877193
+      },
+      "terminations": {
+        "user_stop": 453,
+        "max_steps": 3
+      },
+      "all_four": 109
+    }
+  }
+}

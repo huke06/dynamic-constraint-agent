@@ -1,0 +1,70 @@
+{
+  "source": "D:\\dynamic agent\\results\\round32-official-three-domain\\deepseek-flash-pass1",
+  "source_freeze_sha256": "7952b6f61062b51b2650eff0f3d57e010995d6330a2f92f4f09caf8417469868",
+  "runner_sha256": "802cf8fd9be1e324dd40608a7c7a3bf05864102274385adb2b38bb731d423bf2",
+  "backend_sha256": "fdfbaa650e00056aeab3ab7f123c9cd7938612eebfca1a4e28a3ba4555f52775",
+  "config": {
+    "agent": "llm_agent",
+    "user": "user_simulator",
+    "llm_agent": "qwen3.5-4b-q4-k-m/agent",
+    "llm_user": "deepseek-flash",
+    "llm_args_agent": {
+      "temperature": 0.0,
+      "num_retries": 0
+    },
+    "llm_args_user": {
+      "temperature": 0.0,
+      "num_retries": 0
+    },
+    "max_steps": 200,
+    "max_errors": 10
+  },
+  "workers": 1,
+  "budgets": {
+    "airline": [
+      65536,
+      3400
+    ],
+    "retail": [
+      73728,
+      1700
+    ]
+  },
+  "registered_errors": [
+    {
+      "domain": "airline",
+      "trial": 0,
+      "task_id": "7",
+      "type": "JSONDecodeError",
+      "error": "Unterminated string starting at: line 1 column 12 (char 11)"
+    },
+    {
+      "domain": "airline",
+      "trial": 0,
+      "task_id": "35",
+      "type": "JSONDecodeError",
+      "error": "Expecting value: line 1 column 271 (char 270)"
+    },
+    {
+      "domain": "airline",
+      "trial": 0,
+      "task_id": "45",
+      "type": "JSONDecodeError",
+      "error": "Unterminated string starting at: line 1 column 12 (char 11)"
+    },
+    {
+      "domain": "retail",
+      "trial": 0,
+      "task_id": "110",
+      "type": "BadRequestError",
+      "error": "Error code: 400 - {'error': {'code': 400, 'message': 'request (65779 tokens) exceeds the available context size (65536 tokens), try increasing it', 'type': 'exceed_context_size_error', 'n_prompt_tokens': 65779, 'n_ctx': 65536}}"
+    },
+    {
+      "domain": "retail",
+      "trial": 3,
+      "task_id": "110",
+      "type": "BadRequestError",
+      "error": "Error code: 400 - {'error': {'code': 400, 'message': 'request (65892 tokens) exceeds the available context size (65536 tokens), try increasing it', 'type': 'exceed_context_size_error', 'n_prompt_tokens': 65892, 'n_ctx': 65536}}"
+    }
+  ]
+}

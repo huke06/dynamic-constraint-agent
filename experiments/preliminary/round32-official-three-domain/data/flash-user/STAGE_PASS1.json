@@ -1,0 +1,30 @@
+{
+  "trials": 1,
+  "status": {
+    "expected": 278,
+    "completed": 274,
+    "errors": 4,
+    "by_domain": {
+      "airline": 47,
+      "retail": 113,
+      "telecom": 114
+    }
+  },
+  "domains": {
+    "airline": {
+      "pass_counting_runtime_errors_as_failures": {
+        "1": 0.58
+      }
+    },
+    "retail": {
+      "pass_counting_runtime_errors_as_failures": {
+        "1": 0.7631578947368421
+      }
+    },
+    "telecom": {
+      "official_pass": {
+        "1": 0.9912280701754386
+      }
+    }
+  }
+}

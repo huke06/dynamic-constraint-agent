@@ -39,4 +39,5 @@
 |29 DeepSeek 在线与定向修复|在线双组对照，复核 R_RDB01 并归档当前授权修复。|[目录](round29-matched-deepseek/README.md)|原批次与两次定向复跑归档|
 |30 DeepSeek Pass⁴|同一修复版本覆盖 20 道题，四轮共 160 条轨迹。官方 18/20、框架 20/20 四次均合规。|[目录](round30-pass4/README.md)|四轮原始轨迹与预检归档|
 |31 Qwen3.5-4B 本地 Pass⁴|20 题四轮共 160 条。官方 Pass¹ 68/80、Pass⁴ 17/20，框架 80/80、20/20。两组 9 道变化题四次均合规。|[结果](round31-local-pass4/results/qwen01/RESULTS.md)|[四轮原始轨迹与预检](round31-local-pass4/README.md#正式结果)|
+|32 τ²-bench 三域用户模型对照|固定本地 Qwen 智能体后，Flash 用户条件的电信 Pass⁴ 为 95.61%，双 Qwen 为 0.00%。零售提高、航空四次全过率下降。另复验 5 条运行异常。|[结果与复验](round32-official-three-domain/RESULTS.md)|[正式轨迹与校验清单](round32-official-three-domain/ARTIFACTS.json)|
 研究问题与三个模块依据见[研究定位](../../docs/research_basis.md)，逐轮决定见[研究日志](../../docs/research_log.md)。

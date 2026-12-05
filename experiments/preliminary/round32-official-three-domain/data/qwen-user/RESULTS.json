@@ -1,0 +1,66 @@
+{
+  "complete": true,
+  "status": {
+    "expected": 1112,
+    "completed": 1112,
+    "errors": 0,
+    "by_domain": {
+      "airline": 200,
+      "retail": 456,
+      "telecom": 456
+    }
+  },
+  "domains": {
+    "airline": {
+      "tasks": 50,
+      "trajectories": 200,
+      "successes": 108,
+      "all_four": 27,
+      "average_reward": 0.54,
+      "pass": {
+        "1": 0.54,
+        "2": 0.54,
+        "3": 0.54,
+        "4": 0.54
+      },
+      "terminations": {
+        "user_stop": 184,
+        "max_steps": 16
+      }
+    },
+    "retail": {
+      "tasks": 114,
+      "trajectories": 456,
+      "successes": 209,
+      "all_four": 36,
+      "average_reward": 0.4583333333333333,
+      "pass": {
+        "1": 0.4583333333333333,
+        "2": 0.37719298245614036,
+        "3": 0.34649122807017546,
+        "4": 0.3157894736842105
+      },
+      "terminations": {
+        "user_stop": 448,
+        "max_steps": 8
+      }
+    },
+    "telecom": {
+      "tasks": 114,
+      "trajectories": 456,
+      "successes": 21,
+      "all_four": 0,
+      "average_reward": 0.046052631578947366,
+      "pass": {
+        "1": 0.046052631578947366,
+        "2": 0.014619883040935672,
+        "3": 0.0043859649122807015,
+        "4": 0.0
+      },
+      "terminations": {
+        "max_steps": 434,
+        "user_stop": 22
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "domain_order": [
+    "airline",
+    "retail",
+    "telecom"
+  ],
+  "frozen_runner_sha256": "5ab55f5b84f2eba141fcdb98a7a5aa12e7165ff866d77d03605afa599e945ca6",
+  "effective_runner_sha256": "fb1c8bb42c4ce9913fe98142ccb367d8e67b0785d45637eee5e8ad6a24ed1955"
+}
